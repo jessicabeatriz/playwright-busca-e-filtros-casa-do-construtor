@@ -1,9 +1,7 @@
 # 🧪 Automação E2E – Casa do Construtor  
 **Playwright + JavaScript | Page Object Model (POM)**
 
-Este projeto consiste na automação End-to-End (E2E) do fluxo de aluguel de equipamentos no site da **Casa do Construtor**, simulando a jornada de um usuário real ("Caminho Feliz"), utilizando **Playwright com JavaScript**, aplicando boas práticas de **Page Object Model (POM)**.
-
-O objetivo é validar a seleção de localidade, busca de produtos e consistência das informações apresentadas.
+Este projeto de automação valida o **motor de busca** do site da Casa do Construtor, garantindo que as regras de negócio de exibição de resultados e tratamento de erros estejam funcionando conforme esperado, utilizando **Playwright com JavaScript**, aplicando boas práticas de **Page Object Model (POM)**.
 
 🔗 Site testado: https://casadoconstrutor.com.br/pt-br
 
@@ -19,19 +17,17 @@ O objetivo é validar a seleção de localidade, busca de produtos e consistênc
 ---
 
 ## 📌 Escopo do Desafio
-Você deve criar um projeto de automação que navegue pelo site da Casa do
-Construtor (https://casadoconstrutor.com.br/pt-br), simulando o interesse de um cliente em
-alugar um equipamento.
-Fluxo a ser automatizado:
-1. Configuração de Localização: Acessar a home page e interagir com o seletor de
-localidade (Estado/Cidade) para definir uma loja (ex: SP / Rio Claro ou outra de sua
-escolha). Este passo é essencial para visualização de preços e produtos.
-2. Busca: Pesquisar por um equipamento comum, por exemplo: "Betoneira" ou
-"Andaime".
-3. Seleção: Na lista de resultados, clicar no primeiro produto disponível.
-4. Validação Cruzada: Validar se o Nome do Produto exibido na página de detalhes é
-idêntico ao nome que foi clicado na lista de resultados.
-5. Evidência: O teste deve gerar um screenshot ou log de sucesso ao final do fluxo.
+: Você deve criar um projeto de automação que utilize o nosso site
+(https://casadoconstrutor.com.br/pt-br) para validar o funcionamento do motor de busca.
+Cenário a ser automatizado:
+1. Pré-condição: Acessar o site e definir uma localização válida (Estado/Cidade) para
+habilitar a visualização de produtos.
+2. Cenário Positivo: Realizar uma busca por um termo válido (exemplo: "Limpeza") e
+validar se o sistema retornou resultados visíveis na tela.
+3. Cenário Negativo: Limpar a busca e pesquisar por um termo inexistente ou
+aleatório (exemplo: "produtoteste12345").
+4. Validação Final: Garantir que o sistema exibe a mensagem correta de "Nenhum
+produto encontrado" (ou comportamento equivalente) para a busca negativa.
 
 ---
 
@@ -49,8 +45,8 @@ O projeto segue o padrão **Page Object Model (POM)**:
  
 1️⃣ **Clone o repositório:**
 ```
-git clone https://github.com/jessicabeatriz/nome-do-repositorio.git
-cd playwright-e2e-caminho-feliz-casa-do-construtor
+git clone https://github.com/jessicabeatriz/playwright-busca-e-filtros-casa-do-construtor.git
+cd playwright-busca-e-filtros-casa-do-construtor
 ```
 2️⃣ **Instale as dependências:**
 ```
@@ -77,7 +73,6 @@ npx playwright install
 
 📸 Evidências
 
-<img width="1863" height="795" alt="image" src="https://github.com/user-attachments/assets/5958a2a2-4688-429e-94d9-ed94159a067a" />
 
 Os testes geram screenshots automáticos ao final do fluxo, armazenados na pasta:
 
