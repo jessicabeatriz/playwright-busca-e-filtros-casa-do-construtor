@@ -11,9 +11,6 @@ Este projeto de automação valida o **motor de busca** do site da Casa do Const
 * **JavaScript:** Linguagem de programação.
 * **Node.js:** Ambiente de execução.
 
-> ⚠️ **Nota de Compatibilidade:**
-> Atualmente, a execução dos testes está validada e estável para os motores **Chromium** (Google Chrome, Edge) e **Firefox**.
-> A compatibilidade com **WebKit** (Safari) ainda não foi implementada.
 ---
 
 ## 📌 Escopo do Desafio
@@ -73,6 +70,7 @@ npx playwright install
 
 📸 Evidências
 
+<img width="1857" height="726" alt="image" src="https://github.com/user-attachments/assets/4fe34290-be38-430d-a53c-d1a1fe91fb8c" />
 
 Os testes geram screenshots automáticos ao final do fluxo, armazenados na pasta:
 
