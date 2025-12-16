@@ -14,7 +14,7 @@ Este projeto de automação valida o **motor de busca** do site da Casa do Const
 ---
 
 ## 📌 Escopo do Desafio
-: Você deve criar um projeto de automação que utilize o nosso site
+Você deve criar um projeto de automação que utilize o nosso site
 (https://casadoconstrutor.com.br/pt-br) para validar o funcionamento do motor de busca.
 Cenário a ser automatizado:
 1. Pré-condição: Acessar o site e definir uma localização válida (Estado/Cidade) para
@@ -79,4 +79,5 @@ Os testes geram screenshots automáticos ao final do fluxo, armazenados na pasta
 👩‍💻 Autora
 
 Jéssica Beatriz da Silva
+
 QA | Desenvolvedora Web
